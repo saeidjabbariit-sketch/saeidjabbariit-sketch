@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Saeid Jabbari
 
-<!--
-**saeidjabbariit-sketch/saeidjabbariit-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud engineer focused on OpenShift, OpenStack and automation.
 
-Here are some ideas to get you started:
+## Skills
+- OpenShift, Kubernetes
+- OpenStack, KVM, VMware vSphere
+- Ansible, Kolla-Ansible, PowerCLI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Resume
+📄 [View my resume](./Saeid-Jabbari-Resume.pdf)
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/saeid-jabbari-980944432)
